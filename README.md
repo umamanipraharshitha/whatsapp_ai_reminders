@@ -129,12 +129,11 @@ cloudflared tunnel --url http://localhost:3000
 
 ### 3. RAG-based Answer
 
-* User asks: “What are the side effects of Paracetamol?”
+* User asks: “What are the the symptoms of cold?”
 * AI replies with context from the medical knowledge base.
 
 ![RAG Answer](screenshots/rag-answer.png)
 
-*Add this screenshot if you capture the AI response from WhatsApp.*
 
 ---
 
