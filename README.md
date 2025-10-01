@@ -64,8 +64,8 @@ flowchart TD
 1. **Clone the repository**
 
 ```bash
-git clone <repo-url>
-cd gemini-rag-whatsapp
+git clone https://github.com/umamanipraharshitha/whatsapp_ai_reminders
+
 ```
 
 2. **Install dependencies**
